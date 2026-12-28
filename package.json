@@ -1,0 +1,19 @@
+{
+  "name": "knolo-second-0217",
+  "description": "Receipt-backed ambiguity tests for an agent handling a repeated hour",
+  "version": "1.0.0",
+  "private": true,
+  "license": "Apache-2.0",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs && node replay.mjs",
+    "rebuild": "node replay.mjs rebuild",
+    "decide": "node replay.mjs decide"
+  },
+  "dependencies": {
+    "@knolo/box": "0.1.2",
+    "@knolo/cli": "6.2.11",
+    "@knolo/mcp": "0.2.4"
+  }
+}
